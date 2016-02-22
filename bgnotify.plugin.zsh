@@ -40,7 +40,7 @@ bgnotify () { ## args: (title, subtitle)
   elif hash growlnotify 2>/dev/null; then #osx growl
     growlnotify -m "$1" "$2"
   elif hash notify-send 2>/dev/null; then #ubuntu gnome!
-    notify-send "$1" "$2"
+    notify-send --icon=terminal "$1" "$2"
   elif hash kdialog 2>/dev/null; then #ubuntu kde!
     kdialog  -title "$1" --passivepopup  "$2" 5
   elif hash notifu 2>/dev/null; then #cygwyn support!
